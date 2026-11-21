@@ -1,0 +1,517 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Marvel:wght@400;700&display=swap');
+
+/* --------------- Color Scheme ---------------- */
+
+:root {
+    --lavender: #B7AEF2;
+    --pale-lavender: #DBD8F2;
+    --periwinkle: #6C72D9;
+    --slate-blue: #3B478C;
+    --midnight-navy: #102040;
+
+    --background: #DBD8F2;
+    --surface: #B7AEF2;
+    --text: #102040;
+    --muted: #3B478C;
+    --accent: #3B478C;
+    --accent-text: #FFFFFF;
+
+    color-scheme: light;
+}
+
+/* --------------- Dark Mode ---------------- */
+
+:root[data-theme="dark"] {
+    --background: #102040;
+    --surface: #203358;
+    --text: #FFFFFF;
+    --muted: #DBD8F2;
+    --accent: #B7AEF2;
+    --accent-text: #102040;
+
+    color-scheme: dark;
+}
+
+/* --------------- Box Sizing ---------------- */
+
+html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+/* --------------- Global Styles ---------------- */
+
+body {
+    font-family: "Marvel", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #6C72D9;
+    outline-offset: 4px;
+}
+
+/* --------------- Utility Classes ---------------- */
+
+.container {
+    width: 80vw;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 100;
+    padding: 10px 15px;
+    background-color: #FFFFFF;
+    color: #102040;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* --------------- Header ---------------- */
+
+.site-header {
+    background-color: #3B478C;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 40px;
+    border-bottom: 3px solid #102040;
+}
+
+.header-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-shadow: 1px 1px #000000;
+}
+
+.brand span {
+    color: #DBD8F2;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* --------------- Navigation ---------------- */
+
+.site-nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.site-nav ul li {
+    list-style: none;
+}
+
+.site-nav a {
+    display: block;
+    padding: 5px 15px;
+    background-color: #6C72D9;
+    color: #FFFFFF;
+    text-decoration: none;
+    border: 3px inset #102040;
+    border-radius: 8px 25px;
+    transition: background-color 0.3s;
+}
+
+.site-nav a:hover {
+    background-color: #102040;
+}
+
+.site-nav a[aria-current="page"] {
+    background-color: #102040;
+    border-color: #B7AEF2;
+}
+
+/* --------------- Theme Button ---------------- */
+
+.theme-toggle {
+    font-family: inherit;
+    font-size: 18px;
+    padding: 5px 15px;
+    background-color: #6C72D9;
+    color: #FFFFFF;
+    border: 3px inset #102040;
+    border-radius: 8px 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.theme-toggle:hover {
+    background-color: #102040;
+}
+
+/* --------------- Hero Section ---------------- */
+
+.hero {
+    padding: 60px 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.eyebrow {
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1.15;
+    margin: 15px 0;
+    color: var(--text);
+}
+
+.lead {
+    color: var(--text);
+    font-size: 23px;
+    line-height: 1.6;
+}
+
+.hero figure {
+    margin: 0;
+}
+
+.hero img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 5px solid var(--periwinkle);
+    border-radius: 10px;
+    padding: 5px;
+    background-color: var(--surface);
+}
+
+figcaption {
+    font-size: 16px;
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+/* --------------- Buttons ---------------- */
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--accent);
+    color: var(--accent-text);
+    text-decoration: none;
+    font-weight: bold;
+    border: 3px inset var(--periwinkle);
+    border-radius: 8px 25px;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: var(--periwinkle);
+    color: #FFFFFF;
+}
+
+.button-secondary {
+    background-color: transparent;
+    color: var(--text);
+    border-color: var(--slate-blue);
+}
+
+.button-secondary:hover {
+    background-color: var(--slate-blue);
+    color: #FFFFFF;
+}
+
+/* --------------- Sections ---------------- */
+
+.section {
+    padding: 60px 0;
+}
+
+.feature {
+    background-color: var(--surface);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.section-head {
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+.section-head h2,
+.feature-grid h2 {
+    font-size: clamp(30px, 3vw, 40px);
+    line-height: 1.2;
+    color: var(--muted);
+    border-bottom: 2px solid var(--periwinkle);
+    padding-bottom: 10px;
+    margin: 10px 0;
+}
+
+.section-head p,
+.feature-grid p {
+    color: var(--text);
+}
+
+/* --------------- Cards ---------------- */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.grid-two {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--periwinkle);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.feature .card {
+    background-color: var(--background);
+}
+
+.card h3 {
+    color: var(--text);
+    font-size: 25px;
+    margin-top: 0;
+    border-left: 7px solid var(--periwinkle);
+    padding-left: 10px;
+}
+
+.card p {
+    color: var(--text);
+}
+
+.fact-list {
+    padding-left: 20px;
+}
+
+.fact-list li {
+    margin-bottom: 12px;
+}
+
+/* --------------- NASA Sources ---------------- */
+
+.source-list {
+    padding-left: 25px;
+}
+
+.source-list li {
+    margin-bottom: 12px;
+}
+
+.source-list a {
+    color: var(--muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.source-list a:hover {
+    color: var(--text);
+}
+
+
+/* --------------- Contact Page ---------------- */
+
+.contact-intro {
+    max-width: 800px;
+    text-align: center;
+}
+
+.contact-intro .lead {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: var(--background);
+    border: 2px solid var(--periwinkle);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.form-container iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-height: 650px;
+    border: none;
+}
+
+@media screen and (max-width: 500px) {
+    .form-container {
+        padding: 10px;
+    }
+}
+
+/* --------------- Footer ---------------- */
+
+.site-footer {
+    background-color: #102040;
+    color: #FFFFFF;
+    padding: 30px 0;
+    text-align: center;
+    border-top: 3px solid #6C72D9;
+}
+
+.site-footer a {
+    color: #DBD8F2;
+}
+
+.site-footer a:hover {
+    color: #B7AEF2;
+}
+
+.small {
+    font-size: 16px;
+}
+
+/* --------------- Media Queries ---------------- */
+
+@media screen and (max-width: 800px) {
+
+    .container {
+        width: 90vw;
+    }
+
+    .hero-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grid,
+    .grid-two {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .container {
+        width: 95vw;
+    }
+
+    .site-header {
+        padding: 20px;
+    }
+
+    .brand {
+        font-size: 2.2rem;
+    }
+
+    .header-actions {
+        flex-direction: column;
+    }
+
+    .site-nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .grid,
+    .grid-two {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    .form-container {
+        padding: 10px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .site-nav a,
+    .theme-toggle,
+    .button {
+        transition: none;
+    }
+}

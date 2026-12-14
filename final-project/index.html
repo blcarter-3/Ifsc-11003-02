@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore NASA's Mars rover missions.">
+    <title>Home | Mars Rover Explorer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header>
+        <h1>Mars Rover Explorer</h1>
+        <p>Exploring the Red Planet</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+
+        <button id="menu-toggle" class="menu-toggle"
+                aria-expanded="false" aria-controls="nav-links"
+                type="button" hidden>
+            Menu
+        </button>
+
+        <ul id="nav-links">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="curiosity.html">Curiosity</a></li>
+            <li><a href="perseverance.html">Perseverance</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle" type="button" hidden>
+            Dark Mode
+        </button>
+
+    </nav>
+
+    <main id="main-content">
+
+        <section class="hero">
+
+            <div class="hero-content">
+                <h2>Discover the Red Planet</h2>
+
+                <p>
+                    For decades, NASA has sent robotic explorers to Mars
+                    to study its environment, geology, and history.
+                    These missions help scientists better understand
+                    the possibility of life beyond Earth.
+                </p>
+
+                <a class="button" href="#rovers">Meet the Rovers</a>
+            </div>
+
+            <img src="assets/img/mars-overview.webp.jpg"
+                 alt="Rocky Martian landscape">
+
+        </section>
+
+        <section id="rovers">
+
+            <h2>Meet the Rovers</h2>
+
+            <div class="rover-grid">
+
+                <article class="rover-card">
+
+                    <img src="assets/img/curiosity.webp.jpg"
+                         alt="NASA's Curiosity rover">
+
+                    <h3>Curiosity</h3>
+
+                    <p class="mission-date">Mars Science Laboratory</p>
+
+                    <p>
+                        Curiosity explores Gale Crater to determine
+                        whether Mars once had conditions suitable
+                        for microbial life.
+                    </p>
+
+                    <a class="button" href="curiosity.html">
+                        Explore Curiosity
+                    </a>
+
+                </article>
+
+                <article class="rover-card">
+
+                    <img src="assets/img/perseverance.webp.jpg"
+                         alt="NASA's Perseverance rover">
+
+                    <h3>Perseverance</h3>
+
+                    <p class="mission-date">Mars 2020 Mission</p>
+
+                    <p>
+                        Perseverance searches for evidence of ancient
+                        life and collects Martian rock samples for
+                        possible future return to Earth.
+                    </p>
+
+                    <a class="button" href="perseverance.html">
+                        Explore Perseverance
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Compare the Rovers</h2>
+
+            <table>
+                <caption>Curiosity and Perseverance Mission Comparison</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Feature</th>
+                        <th scope="col">Curiosity</th>
+                        <th scope="col">Perseverance</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th scope="row">Launch</th>
+                        <td>2011</td>
+                        <td>2020</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Landing</th>
+                        <td>2012</td>
+                        <td>2021</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Location</th>
+                        <td>Gale Crater</td>
+                        <td>Jezero Crater</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Main Goal</th>
+                        <td>Study past habitability</td>
+                        <td>Search for signs of ancient life</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section>
+
+            <h2>Why Explore Mars?</h2>
+
+            <p>
+                Exploring Mars allows scientists to learn more about
+                the history of our solar system, the possibility of
+                life beyond Earth, and the challenges of future
+                human space exploration.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Additional Resources</h2>
+
+            <ul>
+                <li>
+                    <a href="https://science.nasa.gov/mars/">
+                        NASA Mars Exploration
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://images.nasa.gov/">
+                        NASA Image and Video Library
+                    </a>
+                </li>
+            </ul>
+
+        </section>
+
+    </main>
+
+ <footer class="site-footer">
+        <div class="container">
+
+            <p><strong>Mars Rover Explorer</strong> — A student educational website.</p>
+
+           <p>&copy; 2026 Bra'Shawn Carter</p>
+           <p>Contact: <a href="blcarter2@ualr.edu">Email Me</a></p>
+
+            <p class="small">
+                This website was created as a student project for educational purposes.
+                NASA is not affiliated with or endorsing this work.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

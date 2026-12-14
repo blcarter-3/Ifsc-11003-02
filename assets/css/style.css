@@ -1,3 +1,90 @@
-body{
-    background-color: #B7AEF2;
+/* Page */
+body {
+    background-color: #102040;
+    color: #DBD8F2;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1 {
+    color: #DBD8F2;
+    font-size: 36px;
+    text-align: center;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #6C72D9;
+    padding-bottom: 20px;
+}
+
+h2 {
+    color: #B7AEF2;
+    font-size: 24px;
+}
+
+/* Navigation */
+nav {
+    background-color: #3B478C;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px #00000040;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 10px 0;
+}
+
+nav a {
+    display: block;
+    background-color: #102040;
+    padding: 12px 18px;
+    border-left: 4px solid #6C72D9;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #DBD8F2;
+    color: #102040;
+    padding-left: 25px;
+}
+
+/* Content Sections */
+section {
+    background-color: #3B478C;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border-top: 4px solid #6C72D9;
+    box-shadow: 0 5px 15px #00000040;
+}
+
+/* Links */
+a {
+    color: #B7AEF2;
+}
+
+a:hover {
+    color: #DBD8F2;
+}
+
+a:focus-visible {
+    outline: 2px solid #DBD8F2;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    border-top: 2px solid #6C72D9;
+    padding: 20px;
+    margin-top: 30px;
 }

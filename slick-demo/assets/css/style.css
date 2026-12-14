@@ -1,0 +1,119 @@
+body {
+    background: linear-gradient(135deg, #102040, #3B478C);
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #DBD8F2;
+}
+
+/* Page Header */
+
+header {
+    text-align: center;
+    padding: 40px 20px 0;
+}
+
+header h1 {
+    color: #B7AEF2;
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #DBD8F2;
+    font-size: 16px;
+}
+
+/* Images */
+
+img {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 10px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* Slideshow Container */
+
+.container {
+    margin: 40px auto;
+    width: 70vw;
+    max-width: 700px;
+    padding: 10px;
+    background-color: #3B478C;
+    border: 2px solid #6C72D9;
+    border-radius: 15px;
+    box-shadow: 0 0 30px #6C72D9;
+}
+
+/* Customize Previous/Next/Dots/Autoplay */
+
+.slick-autoplay-toggle-button,
+.slick-prev .slick-prev-icon,
+.slick-next .slick-next-icon,
+.slick-dots li button .slick-dot-icon {
+    color: #DBD8F2;
+}
+
+/* Active Dot */
+
+.slick-dots li.slick-active button .slick-dot-icon {
+    color: #B7AEF2;
+}
+
+/* Hover Effects */
+
+.slick-prev:hover .slick-prev-icon,
+.slick-next:hover .slick-next-icon,
+.slick-autoplay-toggle-button:hover {
+    color: #B7AEF2;
+}
+
+/* Customize Active State */
+
+.slick-next:focus .slick-next-icon,
+.slick-next:focus .slick-prev-icon,
+.slick-prev:focus .slick-next-icon,
+.slick-prev:focus .slick-prev-icon,
+.slick-dots li button:focus .slick-dot-icon:before,
+.slick-dots li.slick-active button:focus .slick-dot-icon,
+.slick-autoplay-toggle-button:focus {
+    color: #B7AEF2;
+}
+/* Stacked Card Effect */
+
+.fade .slick-list {
+    overflow: visible;
+    border-radius: 10px;
+    box-shadow:
+        0 8px 0 -3px #6C72D9,
+        0 16px 0 -6px #B7AEF2,
+        0 24px 0 -9px #3B478C;
+}
+
+/* Keep Previous Card Underneath */
+
+.card-under {
+    opacity: 1 !important;
+}
+
+/* Animate Incoming Card */
+
+.card-shuffle img {
+    animation: shuffle 700ms ease-in-out;
+}
+
+@keyframes shuffle {
+    from {
+        transform: translate(40px, -30px)
+                   rotate(8deg)
+                   scale(0.95);
+    }
+
+    to {
+        transform: translate(0, 0)
+                   rotate(0deg)
+                   scale(1);
+    }
+}
